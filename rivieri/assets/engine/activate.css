@@ -1,0 +1,64 @@
+/* Rivieri activation modal. Each version re-skins it by setting these on :root. */
+:root {
+  --ra-bg: #fff; --ra-fg: #1a1a1a; --ra-muted: #6b6b6b; --ra-line: #dcdcdc; --ra-field: #fff;
+  --ra-accent: #1a1a1a; --ra-accent-fg: #fff; --ra-radius: 0px; --ra-btn-radius: 0px; --ra-field-radius: 0px;
+  --ra-font-display: Georgia, serif; --ra-font-body: system-ui, sans-serif; --ra-title-size: 30px; --ra-title-weight: 400;
+  --ra-title-tracking: 0; --ra-title-transform: none; --ra-btn-transform: uppercase; --ra-btn-tracking: .12em; --ra-btn-size: 12px; --ra-btn-h: 52px;
+  --ra-kicker-transform: uppercase; --ra-kicker-tracking: .16em; --ra-scrim: rgba(0, 0, 0, .55); --ra-width: 560px;
+}
+html.ra-lock { overflow: hidden; }
+.ra { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; padding: 16px; font-family: var(--ra-font-body); color: var(--ra-fg); }
+.ra[hidden] { display: none; }
+.ra-scrim { position: absolute; inset: 0; background: var(--ra-scrim); opacity: 0; transition: opacity .32s ease; }
+.ra-panel { position: relative; width: min(var(--ra-width), 100%); max-height: calc(100dvh - 32px); overflow: auto; background: var(--ra-bg); border-radius: var(--ra-radius);
+  padding: 48px 44px 36px; transform: translateY(24px); opacity: 0; transition: transform .42s cubic-bezier(.2, .7, .2, 1), opacity .32s ease; box-shadow: 0 30px 80px rgba(0, 0, 0, .25); }
+.ra.is-open .ra-scrim { opacity: 1; } .ra.is-open .ra-panel { transform: none; opacity: 1; }
+.ra-x { position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; display: grid; place-items: center; background: none; border: 0; color: var(--ra-fg); cursor: pointer; }
+.ra-progress { position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--ra-line); } .ra-progress i { display: block; height: 100%; width: 0; background: var(--ra-accent); transition: width .5s ease; }
+.ra-body.ra-in > * { animation: raIn .5s cubic-bezier(.2, .7, .2, 1) both; } .ra-body.ra-in > *:nth-child(2) { animation-delay: .04s } .ra-body.ra-in > *:nth-child(3) { animation-delay: .08s } .ra-body.ra-in > *:nth-child(n+4) { animation-delay: .12s }
+@keyframes raIn { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+.ra-kicker { margin: 0 0 12px; font-size: 11px; letter-spacing: var(--ra-kicker-tracking); text-transform: var(--ra-kicker-transform); color: var(--ra-muted); }
+.ra-title { margin: 0 0 10px; font-family: var(--ra-font-display); font-weight: var(--ra-title-weight); font-size: var(--ra-title-size); line-height: 1.12; letter-spacing: var(--ra-title-tracking); text-transform: var(--ra-title-transform); }
+.ra-desc { margin: 0 0 26px; font-size: 15px; line-height: 1.55; color: var(--ra-muted); }
+.ra-form { display: grid; gap: 16px; }
+.ra-field { display: grid; gap: 7px; font-size: 12px; letter-spacing: .04em; color: var(--ra-muted); }
+.ra-field input, .ra-field select { width: 100%; height: 50px; padding: 0 14px; font: 16px/1 var(--ra-font-body); color: var(--ra-fg); background: var(--ra-field); border: 1px solid var(--ra-line); border-radius: var(--ra-field-radius); outline: none; transition: border-color .2s; appearance: none; -webkit-appearance: none; }
+.ra-field select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; }
+.ra-field input:focus, .ra-field select:focus { border-color: var(--ra-accent); }
+.ra-field input[aria-invalid=true] { border-color: #c0392b; } .ra-field em { font-style: normal; color: #c0392b; min-height: 0; font-size: 12px; } .ra-field em:empty { display: none; }
+.ra-phone > div { display: grid; grid-template-columns: 118px 1fr; gap: 8px; }
+.ra-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; height: var(--ra-btn-h); margin-top: 6px; border: 0; border-radius: var(--ra-btn-radius); background: var(--ra-accent); color: var(--ra-accent-fg);
+  font: 500 var(--ra-btn-size)/1 var(--ra-font-body); letter-spacing: var(--ra-btn-tracking); text-transform: var(--ra-btn-transform); text-decoration: none; cursor: pointer; transition: opacity .2s, transform .2s; }
+.ra-btn:hover { opacity: .88; } .ra-btn:disabled { opacity: .35; cursor: not-allowed; }
+.ra-priv { margin: 2px 0 0; font-size: 12px; color: var(--ra-muted); text-align: center; }
+.ra-link { background: none; border: 0; padding: 12px 0; color: var(--ra-muted); font: 13px var(--ra-font-body); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ra-mode { display: inline-grid; grid-auto-flow: column; border: 1px solid var(--ra-line); border-radius: var(--ra-btn-radius); margin-bottom: 20px; overflow: hidden; }
+.ra-mode button { padding: 10px 18px; background: none; border: 0; font: 13px var(--ra-font-body); color: var(--ra-muted); cursor: pointer; }
+.ra-mode button[aria-checked=true] { background: var(--ra-accent); color: var(--ra-accent-fg); }
+.ra-sched { display: grid; grid-template-columns: 1fr 150px; gap: 22px; }
+.ra-calhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; font-size: 15px; text-transform: capitalize; }
+.ra-nav { width: 34px; height: 34px; border: 1px solid var(--ra-line); border-radius: 50%; background: none; color: var(--ra-fg); cursor: pointer; font-size: 18px; line-height: 1; }
+.ra-nav:disabled { opacity: .25; cursor: default; }
+.ra-dow, .ra-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+.ra-dow span { font-size: 11px; color: var(--ra-muted); padding: 4px 0; }
+.ra-grid > * { aspect-ratio: 1; display: grid; place-items: center; font-size: 14px; border-radius: 50%; }
+.ra-off { color: var(--ra-line); }
+.ra-day { border: 0; background: rgba(0,0,0,.06); background: color-mix(in srgb, var(--ra-accent) 9%, transparent); color: var(--ra-fg); font-weight: 600; cursor: pointer; transition: background .2s; }
+.ra-day:hover { background: rgba(0,0,0,.12); background: color-mix(in srgb, var(--ra-accent) 20%, transparent); } .ra .ra-day.is-sel { background: var(--ra-accent); color: var(--ra-accent-fg); }
+.ra-slots { display: grid; gap: 8px; align-content: start; max-height: 300px; overflow: auto; padding-right: 4px; }
+.ra-slot { height: 42px; border: 1px solid var(--ra-accent); border-radius: var(--ra-btn-radius); background: none; color: var(--ra-accent); font: 600 14px var(--ra-font-body); cursor: pointer; transition: background .2s, color .2s; }
+.ra-slot:hover, .ra-slot.is-sel { background: var(--ra-accent); color: var(--ra-accent-fg); }
+.ra-hint { font-size: 13px; color: var(--ra-muted); margin: 40px 0 0; }
+.ra-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 24px; } .ra-actions .ra-btn { width: auto; padding: 0 28px; margin: 0; }
+.ra-cal { width: 100%; height: 620px; border: 0; }
+.ra-done { text-align: center; } .ra-check { display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: #25d366; color: #fff; margin-bottom: 18px; }
+.ra-popup-blocked .ra-wa { animation: raPulse 1.6s ease-in-out infinite; } @keyframes raPulse { 50% { transform: scale(1.03) } }
+.ra-check-call { background: var(--ra-accent); color: var(--ra-accent-fg); }
+.ra-wa { background: #25d366 !important; color: #fff !important; }
+@media (max-width: 560px) {
+  .ra { padding: 0; align-items: end; }
+  .ra-panel { width: 100%; max-height: 94dvh; padding: 40px 20px 28px; border-radius: max(var(--ra-radius), 14px) max(var(--ra-radius), 14px) 0 0; }
+  .ra-sched { grid-template-columns: 1fr; } .ra-slots { grid-template-columns: repeat(3, 1fr); max-height: none; }
+  .ra-title { font-size: calc(var(--ra-title-size) * .85); }
+}
+@media (prefers-reduced-motion: reduce) { .ra-panel, .ra-scrim, .ra-body.ra-in > * { transition: none; animation: none; } }
