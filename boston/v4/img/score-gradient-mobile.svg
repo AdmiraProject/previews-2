@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -24 221 116" preserveAspectRatio="none">
+<defs>
+<radialGradient id="a" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="10" gradientTransform="matrix(9.7662 0.54504 -2.7043 3.8817 0.0000098263 25.824)"><stop stop-color="#E6F4F5"/><stop offset="1" stop-color="#E6F4F5" stop-opacity="0"/></radialGradient>
+<radialGradient id="b" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="10" gradientTransform="matrix(18.157 -0.92137 4.8796 7.7029 -71.527 18.427)"><stop stop-color="#0B1F4D"/><stop offset="1" stop-color="#0B1F4D" stop-opacity="0"/></radialGradient>
+<radialGradient id="c" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="10" gradientTransform="matrix(-42.504 7.358 -36.372 -16.83 311.78 -5.5801)"><stop stop-color="#E6F4F5"/><stop offset="1" stop-color="#E6F4F5" stop-opacity="0"/></radialGradient>
+<radialGradient id="d" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="10" gradientTransform="matrix(7.1985 4.1916 -31.952 4.3957 75.195 68)"><stop stop-color="#E6F4F5"/><stop offset="1" stop-color="#E6F4F5" stop-opacity="0"/></radialGradient>
+<radialGradient id="e" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="10" gradientTransform="matrix(9.3077 -2.8809 21.961 5.6836 22.467 68)"><stop stop-color="#E4E1F1"/><stop offset="1" stop-color="#E4E1F1" stop-opacity="0"/></radialGradient>
+</defs>
+<rect y="-24" width="221" height="116" fill="#FFFFFF"/>
+<rect y="-24" width="221" height="116" fill="url(#a)" opacity="0.56"/>
+<rect y="-24" width="221" height="116" fill="url(#b)" opacity="0.2"/>
+<rect y="-24" width="221" height="116" fill="url(#c)"/>
+<rect y="-24" width="221" height="116" fill="url(#d)"/>
+<rect y="-24" width="221" height="116" fill="url(#e)"/>
+</svg>
