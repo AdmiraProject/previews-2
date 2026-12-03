@@ -969,3 +969,5 @@ ul{margin:0;padding:0;list-style:none}
  .team{gap:15px}
 }
 @media (max-width:767px){.xp__c{flex:0 0 307px}}
+/* team on mobile: one swipe row (reference 390: section 719h, cards don't stack) */
+@media (max-width:767px){.team{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 0 0 15px;margin:30px -15px 0;scroll-padding-left:15px}.team::-webkit-scrollbar{display:none}.team__c{flex:0 0 196px;scroll-snap-align:start}}

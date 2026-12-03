@@ -951,3 +951,6 @@ html.shot *{animation:none!important;transition:none!important}
   .drow2 .dbook{grid-column:1/-1;text-align:right}
   .rvsum{position:static;order:-1}
 }
+
+.split.nomedia{grid-template-columns:minmax(0,740px)}
+.split.nomedia h3{margin-top:0}
