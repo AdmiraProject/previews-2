@@ -1,0 +1,99 @@
+/* Colegio Universitario Boston — career page layout B (diplomados). Loaded after the version CSS.
+   Measured layout values; Boston palette: accent orange #ED6B00 (glow rgba(237,107,0,.4)), teal #00BFB3. */
+
+/* certificate (centred, tilted) */
+.block-certificate-1{align-items:center;display:flex;flex-direction:column;max-width:746px}
+.block-certificate-1__title{color:var(--color-text-primary);font:var(--font-sans-header-48-medium);letter-spacing:-.01em;margin-bottom:var(--spacing-12);text-align:center}
+.block-certificate-1__images{border-radius:var(--border-radius-8);display:flex;justify-content:center;margin-top:var(--spacing-12);position:relative;width:100%}
+.block-certificate-1__image{box-shadow:10px 9px 250px rgba(237,107,0,.4);height:385px;object-fit:contain;transform:rotate(-3deg);width:auto}
+@media (max-width:1279px){.block-certificate-1__title{margin-bottom:var(--spacing-8)}.block-certificate-1__images{margin-top:var(--spacing-8)}}
+@media (max-width:767px){.block-wrapper-3.block-certificate-1{margin:0 16px;width:auto}.block-certificate-1__title{font:var(--font-sans-header-32-medium);letter-spacing:-.02em}.block-certificate-1__image{height:auto;width:100%}.block-certificate-1__images{width:96%}}
+/* certificate artwork (HTML, 1.285:1 like the measured image) */
+.cbb-cert{aspect-ratio:600/467;width:494px;max-width:100%;box-sizing:border-box;background:#fff;border:1px solid #e3e1de;outline:6px solid #fff;outline-offset:-14px;border-radius:4px;padding:34px 40px 28px;display:flex;flex-direction:column;align-items:center;text-align:center;font-family:Geist,sans-serif;color:#1a1a1a}
+.cbb-cert__logo{height:30px;width:auto;margin-bottom:22px}
+.cbb-cert__k{font-size:13px;line-height:16px;color:#00000080;margin:0 0 4px}
+.cbb-cert__name{font:600 34px/38px 'BHead',Geist,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+.cbb-cert__p{font-size:12px;line-height:16px;margin:0;max-width:360px}
+.cbb-cert__row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;width:100%}
+.cbb-cert__row img{height:40px;width:auto;max-width:110px;object-fit:contain}
+.cbb-cert__row .cbb-cert__seal{height:62px}
+@media (max-width:767px){.cbb-cert{padding:18px 20px 14px;outline-width:4px;outline-offset:-9px}.cbb-cert__logo{height:18px;margin-bottom:10px}.cbb-cert__k{font-size:10px;line-height:12px}.cbb-cert__name{font-size:22px;line-height:26px;margin-bottom:6px}.cbb-cert__p{font-size:9px;line-height:12px}.cbb-cert__row img{height:20px}.cbb-cert__row .cbb-cert__seal{height:36px}}
+
+/* experience slider inside the CTA card */
+.block-cta-2-slider-2-item__image{border-radius:var(--border-radius-8);height:100%;object-fit:cover;width:100%;display:block}
+.block-cta-2-slider-2-item__slide{display:block;flex-shrink:0;height:100%;position:relative;width:100%}
+.swiper-fade .block-cta-2-slider-2-item__slide{opacity:0;pointer-events:none;transition:opacity .3s ease}
+.swiper-fade .block-cta-2-slider-2-item__slide+.block-cta-2-slider-2-item__slide{margin-left:-100%}
+.swiper-fade .block-cta-2-slider-2-item__slide.swiper-slide-thumb-active{opacity:1;pointer-events:auto}
+.block-cta-2-slider-2-item__slide-thumb{background-color:var(--color-gray);display:flex;flex-direction:column;gap:var(--spacing-24);height:100%}
+.block-cta-2-slider-2-item__thumb-info{display:flex;flex-direction:column;gap:var(--spacing-12)}
+.block-cta-2-slider-2-item__title{font:var(--font-sans-header-24-default)}
+.block-cta-2-slider-2-item__description{font:var(--font-sans-body-16-regular-ui)}
+.block-cta-2-slider-2{background-color:var(--color-gray);border-radius:var(--border-radius-8);margin-bottom:var(--spacing-16);max-width:1126px;width:100%;box-sizing:border-box;padding:var(--spacing-56) var(--spacing-80)}
+.block-cta-2-slider-2__wrapper{display:flex;gap:var(--spacing-64)}
+.block-cta-2-slider-2__swiper-main{border-radius:var(--border-radius-8);box-shadow:0 4px 12px #1a1a1a29;flex-shrink:0;height:320px;width:522px;overflow:hidden}
+.block-cta-2-slider-2__content{display:flex;flex-direction:column;justify-content:space-between;width:380px}
+.block-cta-2-slider-2__swiper-thumb{flex:1;overflow:hidden}
+.block-cta-2-slider-2__swiper-wrapper{display:flex;height:100%;position:relative;width:100%}
+.block-cta-2-slider-2__swiper-nav{align-items:center;display:flex;gap:var(--spacing-16)}
+.swiper-button-disabled .block-cta-2-slider-2__swiper-button{background:var(--color-disabled-10-a);border-color:transparent;color:var(--color-tertiary-35-a);cursor:auto;box-shadow:none}
+.block-cta-2-slider-2__swiper-pagination{display:flex;gap:var(--spacing-4)}
+.block-cta-2-slider-2__swiper-pagination .swiper-pagination-bullet{background-color:var(--color-disabled-10-a);border-radius:var(--border-radius-circle);height:8px;width:8px;cursor:pointer;transition:background-color .3s}
+.block-cta-2-slider-2__swiper-pagination .swiper-pagination-bullet-active{background-color:var(--color-black)}
+.block-cta-2-slider-2__tablet-image{display:none}
+@media (max-width:1279px){.block-cta-2-slider-2{background-color:transparent;display:flex;justify-content:center;margin-bottom:var(--spacing-56);padding:0}.block-cta-2-slider-2__wrapper{display:none}
+  .block-cta-2-slider-2__tablet-image{border-radius:var(--border-radius-8);box-shadow:0 4px 12px #1a1a1a29;display:block;height:320px;object-fit:cover;width:522px}}
+@media (max-width:767px){.block-cta-2-slider-2{margin-bottom:var(--spacing-24)}.block-cta-2-slider-2__tablet-image{height:170px;width:280px}}
+
+/* learn block variant */
+.block-learn-2-item__text_font_regular{font:var(--font-sans-body-18-regular-paragraph)}
+@media (max-width:767px){.block-learn-2-item__text_font_regular{font:var(--font-sans-body-16-regular-paragraph)}}
+.block-learn-2__asterisk{color:var(--color-text-tertiary);display:inline-block;font:var(--font-sans-header-32-medium);line-height:1;text-align:start;vertical-align:top}
+@media (max-width:767px){.block-learn-2__asterisk{margin-right:var(--spacing-16)}}
+
+/* career steps variant */
+.block-career-steps-1__title_titleAlignment_center{text-align:center}
+.block-career-steps-1-item__step-digit_rounded_false span{padding:0 var(--spacing-8)}
+.cbb-eq{min-height:113px}
+@media (max-width:767px){.cbb-eq{min-height:0}}
+
+/* other programs: mint/teal variant with top tail */
+.block-other-links-1__icon_bgColor_green{color:var(--color-green-light)}
+.block-other-links-1__inner_bgColor_green{background-color:var(--color-green-light)}
+
+/* mock employer marks (MOCK — replace with real employer logos) */
+.cbb-mocklogo{display:block;color:inherit}
+
+/* about: four role columns fit at desktop, so no arrows (as measured) */
+@media (min-width:1280px){.pg-prog-b .block-about-course-1__swiper-nav{display:none}}
+/* tools strip: measured illustration band height */
+@media (min-width:768px){.pg-prog-b .cb-strip:not(.cb-strip--tall){height:174px}}
+/* reviews: badge ribbon (Boston seals in place of award badges) */
+.cbb-badges{width:min(478px,calc(100vw - 32px));height:159px;box-sizing:border-box;margin-inline:auto;display:flex;align-items:center;justify-content:center;gap:0;position:relative}
+.cbb-badges:before{content:"";position:absolute;left:0;right:0;top:48px;height:64px;background:#fff;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
+.cbb-badges__b{position:relative;width:112px;height:112px;flex:none;border-radius:50%;background:#fff;box-shadow:0 4px 12px #1a1a1a1f;display:flex;align-items:center;justify-content:center;margin:0 -6px;overflow:hidden}
+.cbb-badges__b img{width:78%;height:78%;object-fit:contain}
+@media (max-width:767px){.cbb-badges{height:120px}.cbb-badges:before{top:34px;height:52px}.cbb-badges__b{width:86px;height:86px}}
+@media (max-width:767px){
+  /* measured: one 328-wide band instead of a 2×2 grid */
+  .pg-prog-b .cb-strip:not(.cb-strip--tall){grid-template-columns:1fr 1fr;height:150px}
+  .pg-prog-b .cb-strip:not(.cb-strip--tall) img{aspect-ratio:auto}
+  .pg-prog-b .cb-strip:not(.cb-strip--tall) img:nth-child(n+3){display:none}
+  /* measured photo band height on mobile */
+  .pg-prog-b .block-career-steps-1__image{height:360px;object-fit:cover;object-position:50% 40%}
+}
+
+.pg-prog-b .block-text-download__image-container{display:flex;justify-content:center;align-items:center}
+/* MOCK employer wordmarks (replace with real employer logos) — ink, varied type like the home press wall */
+.cbb-wm-list{max-width:900px;column-gap:48px;row-gap:28px;align-items:center}
+.cbb-wm{display:inline-block;color:#1a1a1a;white-space:nowrap;line-height:1;opacity:.85}
+.cbb-wm--serif{font:700 26px/1 Georgia,"Times New Roman",serif;letter-spacing:-.5px}
+.cbb-wm--ital{font:italic 700 26px/1 Georgia,serif;letter-spacing:-.4px}
+.cbb-wm--caps{font:800 20px/1 Inter,Geist,Arial,sans-serif;letter-spacing:1.5px}
+.cbb-wm--wide{font:500 18px/1 Geist,Arial,sans-serif;letter-spacing:4px}
+.cbb-wm--low{font:600 25px/1 Geist,Arial,sans-serif;letter-spacing:-1px}
+.cbb-wm--heavy{font:900 24px/1 Inter,Geist,Arial,sans-serif;letter-spacing:-.8px}
+@media (max-width:767px){.cbb-wm-list{column-gap:28px;row-gap:20px}.cbb-wm{transform:scale(.8)}}
+.pg-prog-b img.cbb-face{object-fit:cover;object-position:center 22%}
+.block-text-download__image.cbb-face{object-position:center 18%}
+.psb-card .psb-card__price-main,.psb-card .cb-price-word{color:#1a1a1a!important}
