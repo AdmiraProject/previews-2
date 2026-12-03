@@ -187,6 +187,12 @@
     });
   }
 
+  /* segmented toggles (gallery source, scheduled/private dates) */
+  $$('.seg').forEach(function (sg) {
+    var bs = $$('button', sg);
+    bs.forEach(function (b) { b.addEventListener('click', function () { bs.forEach(function (x) { x.classList.toggle('on', x === b); var p = document.getElementById(x.getAttribute('data-seg')); if (p) p.hidden = x !== b; }); }); });
+  });
+
   /* scroll reveal — section heads and card rows fade up 24px, 700ms, 80ms stagger */
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) {
