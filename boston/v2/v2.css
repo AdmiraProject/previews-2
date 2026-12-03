@@ -1592,7 +1592,7 @@ a.app-footer__contact-title{font-size:18px;line-height:20px;font-weight:500;colo
 .discount-span{line-height:48px;padding:0 12px;display:inline-block;font-weight:700;color:#bf5000;font-size:40px;position:relative;font-family:Geist,BHead,Geist,Arial,sans-serif;display:inline-flex;align-items:center;vertical-align:middle;background-size:contain;box-sizing:border-box}
 @media (max-width: 767px){.discount-span{font-size:32px;border-radius:10px;padding:0 8px;line-height:38px}}
 .discount-span.october-2026-offer,.discount-span.halloween-2026-offer,.discount-span.november-offer,.discount-span.november-black-friday-offer,.discount-span.december-2026-offer{width:auto;padding:0}
-.discount-span__december{position:relative;display:block;width:172px;height:56px;background:url("data:image/svg+xml,%3csvg%20width='159'%20height='42'%20viewBox='0%200%20159%2042'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20id='Subtract'%20d='M159%206.2998H151.652V10.5H159V14.7002H151.652V18.9004H159V23.1006H151.652V27.2998H159V31.5H151.652V35.7002H159V42H8C3.58172%2042%208.05347e-08%2038.4183%200%2034V8C0%203.58172%203.58172%200%208%200H159V6.2998Z'%20fill='%23DE4C45'/%3e%3c/svg%3e") 0 4px/159px 42px no-repeat}
+.discount-span__december{position:relative;display:block;width:172px;height:56px;background:url("data:image/svg+xml,%3csvg%20width='159'%20height='42'%20viewBox='0%200%20159%2042'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20id='Subtract'%20d='M159%206.2998H151.652V10.5H159V14.7002H151.652V18.9004H159V23.1006H151.652V27.2998H159V31.5H151.652V35.7002H159V42H8C3.58172%2042%208.05347e-08%2038.4183%200%2034V8C0%203.58172%203.58172%200%208%200H159V6.2998Z'%20fill='%23ED6B00'/%3e%3c/svg%3e") 0 4px/159px 42px no-repeat}
 .discount-span__december:after{content:"";position:absolute;left:129.61px;top:4px;width:14.696px;height:42px;background:repeating-conic-gradient(from 90deg,#F9B27A 0 25%,transparent 0 50%) 0 0/7.348px 8.4px}
 .discount-span__december-text{position:absolute;left:10px;top:14px;width:111px;font-size:32px;line-height:21.76px;color:#FFE3CC;text-align:center;white-space:nowrap}
 .cta-form__image{position:relative;display:flex;align-items:center;margin-top:16px;margin-bottom:16px}
@@ -1722,7 +1722,7 @@ a.app-footer__contact-title{font-size:18px;line-height:20px;font-weight:500;colo
 @media (max-width: 767px){.offer-timer .value{width:36px}}
 @media (max-width: 767px){.offer-timer .divider{width:2px}}
 @media (max-width: 767px){.offer-timer .divider:before,.offer-timer .divider:after{width:2px;height:2px}}
-.app-offer-december-2026{box-sizing:border-box;max-width:746px;width:calc(100% - 16px);overflow:hidden;background:url("data:image/svg+xml,%3csvg%20preserveAspectRatio='none'%20width='746'%20height='72'%20viewBox='0%200%20746%2072'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20id='Subtract'%20d='M746%206H741.278V10H746V14H741.278V18H746V22H741.278V26H746V30H741.278V34H746V38H741.278V42H746V46H741.278V50H746V54H741.278V58H746V62H741.278V66H746V72H0V66H4.72168V62H0V58H4.72168V54H0V50H4.72168V46H0V42H4.72168V38H0V34H4.72168V30H0V26H4.72168V22H0V18H4.72168V14H0V10H4.72168V6H0V0H746V6Z'%20fill='url(%23paint0_linear_0_851)'/%3e%3cdefs%3e%3clinearGradient%20id='paint0_linear_0_851'%20x1='0'%20y1='36'%20x2='746'%20y2='36'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23DE4C45'/%3e%3cstop%20offset='1'%20stop-color='%23ED6F68'/%3e%3c/linearGradient%3e%3c/defs%3e%3c/svg%3e") 0 0 / 100% 100% no-repeat}
+.app-offer-december-2026{box-sizing:border-box;max-width:746px;width:calc(100% - 16px);overflow:hidden;background:url("data:image/svg+xml,%3csvg%20preserveAspectRatio='none'%20width='746'%20height='72'%20viewBox='0%200%20746%2072'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20id='Subtract'%20d='M746%206H741.278V10H746V14H741.278V18H746V22H741.278V26H746V30H741.278V34H746V38H741.278V42H746V46H741.278V50H746V54H741.278V58H746V62H741.278V66H746V72H0V66H4.72168V62H0V58H4.72168V54H0V50H4.72168V46H0V42H4.72168V38H0V34H4.72168V30H0V26H4.72168V22H0V18H4.72168V14H0V10H4.72168V6H0V0H746V6Z'%20fill='url(%23paint0_linear_0_851)'/%3e%3cdefs%3e%3clinearGradient%20id='paint0_linear_0_851'%20x1='0'%20y1='36'%20x2='746'%20y2='36'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23ED6B00'/%3e%3cstop%20offset='1'%20stop-color='%23ED6F68'/%3e%3c/linearGradient%3e%3c/defs%3e%3c/svg%3e") 0 0 / 100% 100% no-repeat}
 .app-offer-december-2026.scrolled{left:0;right:0;margin:0 auto}
 @media (min-width: 768px) and (max-width: 1279px){.app-offer-december-2026{margin:0 auto}}
 @media (max-width: 767px){.app-offer-december-2026{padding:0;height:124px;gap:0;border-radius:8px;background:linear-gradient(90deg,#C85A00 0%,#ED6B00 100%)}}
@@ -2028,3 +2028,90 @@ button.button-main,button.button-2{font-family:inherit;font-weight:500}
 .cb-header--bs .cb-header__wordmark-base{opacity:0}
 .cb-header--bs .cb-header__wordmark-menu{opacity:1}
 @media (max-width:1199px){.bs-util{display:none}.cb-header--bs{top:0}}
+.cb-story__media{flex:1 1 auto;min-height:150px;margin:0;border-radius:var(--radius-md);overflow:hidden;background:var(--color-bg-secondary,#f3f1ee);position:relative}.cb-story__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.cb-story__media--mark{background:#E0F7F5;display:grid;place-items:center}.cb-story__media--mark img{position:static;width:46%;max-width:180px;height:auto;object-fit:contain}
+.block-cta-8__images.cb-trio{height:300px;margin-top:0;align-items:center;justify-content:center}
+.cb-trio .cb-trio__item{width:204px;height:244px;margin:0 -14px;border-radius:24px;border-width:6px}
+.cb-trio .cb-trio__item--2{width:236px;height:292px}
+.cb-trio .cb-trio__item figcaption{left:10px;bottom:10px;font-size:12px;line-height:16px;padding:4px 8px}
+@media (max-width:767px){.block-cta-8__images.cb-trio{height:auto;padding-block:8px}.cb-trio .cb-trio__item{width:112px;height:140px;margin:0 -8px;border-radius:18px;border-width:4px}.cb-trio .cb-trio__item--2{width:132px;height:168px}.cb-trio .cb-trio__item figcaption{font-size:10px;line-height:13px;left:6px;bottom:6px;padding:2px 5px}}
+.cb-header--bs{background:rgba(9,10,10,.72);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid rgba(255,255,255,.08)}
+.cb-header--bs .cb-header__droplist,.cb-header--bs .cb-header__droplist--mega{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 24px 60px rgba(9,10,10,.28),0 0 0 1px rgba(9,10,10,.06)}
+/* long Spanish program names: one consistent size so every row reads on one line */
+@media (width>=1280px){.cb-programs__name{font-size:var(--text-h3-size);line-height:var(--text-h3-line);letter-spacing:-.01em}.cb-programs__row{padding-block:var(--space-5) var(--space-5)}}
+.block-about-course-1 .cb-about-media img,.block-about-course-1 .block-about-course-1__description-image{height:347px;object-fit:cover;object-position:center 30%;border-radius:var(--border-radius-8)}
+.block-about-course-1__description-text{max-width:564px}
+@media (max-width:767px){.block-about-course-1 .cb-about-media img,.block-about-course-1 .block-about-course-1__description-image{height:220px}}
+
+.cb-pill-word{font:500 21px/24px "Inter",var(--font-family-body);letter-spacing:-.4px;color:#fff;display:inline-flex;align-items:center}
+.cb-pill-word--facebook{font-weight:700;letter-spacing:-.6px}
+.cb-trust__uni-item--stack{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.cb-trust__uni-item--stack .cb-uni-cse{height:50px;width:auto}
+.cb-trust__uni-item--stack .cb-uni-mep{height:34px;width:auto;max-width:100%}
+.cb-trust__curated-logo{height:104px;width:auto}
+.cb-laurel-cse{height:30px}.cb-laurel-mep{height:16px}
+.cb-trust__laurel-text{max-width:150px}
+.cb-badge b{font:600 12px/14px var(--font-family-body);white-space:nowrap}
+.cb-badge small{font:500 10px/12px var(--font-family-body);white-space:nowrap}
+.cb-trust .cb-trust__badge+.cb-trust__badge{margin-inline-start:-10px}
+.cb-trust .cb-trust__laurel-logo.cb-laurel-cse{height:34px;width:auto}
+.cb-trust .cb-trust__laurel-logo.cb-laurel-mep{height:20px;width:auto}
+.cb-trust .cb-trust__pill{gap:8px}
+.cb-trust__rated .cb-trust__pill-link{color:#fff;stroke:#fff;opacity:.75}
+
+.cb-press{display:inline-block;color:#121212;white-space:nowrap;line-height:1}
+.cb-press--forbes{font:700 40px/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-1px}
+.cb-press--nacion{font:700 34px/1 Georgia,"Times New Roman",serif;letter-spacing:-.5px}
+.cb-press--financiero{font:italic 700 32px/1 Georgia,serif;letter-spacing:-.6px}
+.cb-press--crhoy{font:800 32px/1 "Inter",Arial,sans-serif;letter-spacing:-1.4px}
+.cb-press--teletica{font:900 32px/1 "Inter",Arial,sans-serif;letter-spacing:-.8px;text-transform:uppercase}
+.cb-press--republica{font:700 30px/1 Georgia,serif;letter-spacing:.5px;text-transform:uppercase}
+.cb-press--observador{font:600 31px/1 "Inter",Arial,sans-serif;letter-spacing:-1px}
+.cb-media-section__slot{height:48px}
+.cb-first-screen__marquee .cb-mq-word{font:500 14px/20px var(--font-family-body);color:#6b6b6b;white-space:nowrap;letter-spacing:-.1px;filter:none;opacity:1;height:auto;width:auto;padding-inline:14px;position:relative}
+.cb-first-screen__marquee .cb-mq-word:after{content:"";position:absolute;right:-2px;top:50%;width:4px;height:4px;border-radius:50%;background:#00BFB3;transform:translateY(-50%)}
+.cb-blog__image{object-fit:cover;object-position:center 35%}
+.cb-instructor-card__logo .cb-lg-boston{height:26px;width:auto;filter:none;opacity:.9;display:block}
+.cb-trust .cb-trust__laurel-logo.cb-laurel-cse{height:46px}.cb-trust .cb-trust__laurel-logo.cb-laurel-mep{height:24px}
+.block-universities-ribbon__logo.cb-rib-mep{height:24px;max-height:none;width:auto}
+.block-universities-ribbon__logo.cb-rib-cse{height:34px;max-height:none;width:auto}
+.cb-dl{white-space:nowrap;width:auto;max-width:none}
+.cb-dl span{white-space:nowrap;overflow:visible}
+.psb-card .cb-inline-link{white-space:nowrap;font-size:16px}
+.cb-tool-ico{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:4px;background:var(--tc);color:#fff;font:700 10px/1 var(--font-family-body,Geist,sans-serif);flex:none}
+.block-about-course-1__salary-item-value{font-variant-numeric:tabular-nums}
+:root{--purple-normal:#5B4BA2;--purple-dark:#4A3C8C;--purple-pale:#ECEAF5;--purple-light:#A79FD3;--blue-normal:#1C6DD0;--blue-dark:#1559AD;--yellow-normal:#E5A33B;--yellow-pale:#FBEBD0;--yellow-light:#F2C77E}
+
+/* ---- career pages: shared-layer fixes (Dec 3) ---- */
+/* alumni below 1279px: wide quote card + swipeable cards (benchmark list-tablet) */
+@media (max-width:1279px){
+  .block-alumni-1__list-slider{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;width:auto}
+  .block-alumni-1__list-slider::-webkit-scrollbar{display:none}
+  .block-alumni-1__list-wrapper{gap:16px}
+  .block-alumni-1__list-wrapper>.block-alumni-1-item{flex:0 0 296px;scroll-snap-align:start}
+  .block-alumni-1__list-tablet .block-alumni-1-item__linkedin-button{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+  .block-alumni-1__list-tablet .block-alumni-1-item__linkedin-button svg{width:16px;height:16px;flex:none}
+  .block-alumni-1__list-tablet .block-alumni-1-item_variant_regular img.block-alumni-1-item__avatar{width:56px!important;height:56px!important;max-width:none;border-radius:50%;object-fit:cover}
+}
+/* promise block: photo returns on mobile in the benchmark's imageTablet slot (178 wide) */
+.cb-mb-photo-m{display:none}
+@media (max-width:767px){.cb-mb-photo-m{display:block;width:178px;height:282px;object-fit:cover;object-position:center 20%;border-radius:12px;transform:none;margin-bottom:24px}}
+/* download button: content-sized (the measured 176px width clipped the Spanish label) */
+.block-text-download__bottom .cb-dl{width:auto;justify-content:flex-start}
+/* start-date sticker: text centred inside the 172px tag at every width */
+.discount-span__december-text{left:8px;width:118px;font-size:30px;overflow:hidden}
+.block-hero-main-1 img.cb-hero-loop{object-fit:cover;width:100%;height:100%;display:block}
+
+/* ---- motion parity (Dec 3): states the coverage-based CSS port missed ---- */
+/* accordions: +/x icon turns 45deg over .3s; content opens instantly (height transition is discrete without interpolate-size) */
+details[open] .block-faq-2-item__icon,details[open] .block-curriculum-1-item__icon{transform:rotate(45deg)}
+.block-faq-2-item::details-content,.block-curriculum-1-item::details-content{height:0;overflow:hidden;transition:height .3s}
+.block-faq-2-item[open]::details-content,.block-curriculum-1-item[open]::details-content{height:auto}
+@media (prefers-reduced-motion:reduce){.block-faq-2-item__icon,.block-curriculum-1-item__icon{transition:none}}
+/* career pages: html,body{height:100%} capped the sticky header at the first screen; keep it pinned the whole page */
+body.pg-prog{height:auto;min-height:100%}
+/* grads CTA rendered as <button>: drop the UA grey so it rests transparent like the link version */
+button.cb-grads__cta{background:transparent}
+/* career pages <1280px: the page header scrolls away with the page (relative), as measured; >=1280 it stays pinned */
+@media (max-width:1279px){body.pg-prog .cb-header{position:relative}}
+.block-text-download__image{object-fit:cover;object-position:center 30%}
+.psb-card .psb-card__price-main,.psb-card .cb-price-word{color:#1a1a1a!important}
