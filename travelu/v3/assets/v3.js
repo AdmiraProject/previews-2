@@ -135,6 +135,7 @@
       var n = 0; cards.forEach(function (c) { var ok = fits(c); c.hidden = !ok; if (ok) n++; });
       if (count) count.textContent = count.getAttribute(n === 1 ? 'data-one' : 'data-many').replace('{n}', n);
       if (empty) empty.hidden = n > 0;
+      if (window.__tvCountGrids) window.__tvCountGrids();
       $$('.dd[data-k]').forEach(function (dd) {
         var k = dd.getAttribute('data-k'); dd.classList.toggle('act', !!state[k]);
         $$('.menu button', dd).forEach(function (b) { b.classList.toggle('on', (b.getAttribute('data-v') || '') === (state[k] || '')); });
@@ -192,6 +193,10 @@
     var bs = $$('button', sg);
     bs.forEach(function (b) { b.addEventListener('click', function () { bs.forEach(function (x) { x.classList.toggle('on', x === b); var p = document.getElementById(x.getAttribute('data-seg')); if (p) p.hidden = x !== b; }); }); });
   });
+
+  /* balanced grids: expose visible card count for count-aware layouts */
+  function countGrids() { $$('.grid3, .revgrid').forEach(function (g) { var n = 0; Array.prototype.forEach.call(g.children, function (c) { if (!c.hidden && !c.classList.contains('empty')) n++; }); g.setAttribute('data-n', n); }); }
+  countGrids(); window.__tvCountGrids = countGrids;
 
   /* scroll reveal — section heads and card rows fade up 24px, 700ms, 80ms stagger */
   if (!reduce && 'IntersectionObserver' in window) {

@@ -954,3 +954,13 @@ html.shot *{animation:none!important;transition:none!important}
 
 .split.nomedia{grid-template-columns:minmax(0,740px)}
 .split.nomedia h3{margin-top:0}
+
+/* balanced grids: rows never end with a lone card (count-aware, centered) */
+.grid3,.revgrid{display:flex!important;flex-wrap:wrap;justify-content:center;gap:35px}
+.revgrid{gap:30px}
+.grid3>*,.revgrid>*{flex:0 0 350px;max-width:350px;min-width:0}
+.revgrid>*{flex-basis:353px;max-width:353px}
+.grid3>.empty,.revgrid>.empty{flex-basis:100%;max-width:none}
+.grid3[data-n="4"],.revgrid[data-n="4"],.grid3[data-n="1"]{max-width:735px;margin-left:auto;margin-right:auto}
+@media (max-width:1180px){.grid3>*,.revgrid>*{flex:0 0 calc(50% - 18px);max-width:350px}.grid3[data-n="1"]>*{flex-basis:350px}}
+@media (max-width:767px){.grid3,.revgrid{gap:40px}.grid3>*,.revgrid>*{flex:0 0 100%;max-width:100%}}

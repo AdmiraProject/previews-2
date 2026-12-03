@@ -926,3 +926,5 @@ body.is-post{background:#fff}
 .bo-m{height:200px;position:relative}.bo-m img,.bo-m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bo-b{padding:14px 16px 18px}.bo-b h3{font-weight:700;font-size:17px;line-height:22px;margin:4px 0 6px}.bo-b p{font-size:14px;line-height:21px;color:#444}
 .feel-g.one{grid-template-columns:1fr}
+@media (min-width:1024px){.sd-g.n5{grid-template-columns:repeat(5,1fr);gap:20px}.sd-g.n4{grid-template-columns:repeat(4,1fr)}.sd-g.n3{grid-template-columns:repeat(3,1fr)}.sd-g.n5 .sd .sd-m{height:280px}}
+.why-in:not(:has(.wm)){grid-template-columns:1fr}
