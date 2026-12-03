@@ -135,3 +135,7 @@ $$('form.js-nl').forEach(function(f){f.addEventListener('submit',function(e){e.p
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var els=[].slice.call(document.querySelectorAll('.day__m img,.day__m video'));if(!els.length)return;var tick=false;
 function run(){var vh=innerHeight;els.forEach(function(e){var r=e.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var k=(r.top+r.height/2-vh/2)/vh;e.style.transform='translate3d(0,'+(-k*40-30).toFixed(1)+'px,0)';});tick=false;}
 addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(run)}},{passive:true});run();})();
+/* destination: "view more" reveals the remaining text-media panels instantly (reference: height → auto, button hidden) */
+document.querySelectorAll('.js-more').forEach(function(b){b.addEventListener('click',function(){var w=b.closest('.bestof');var p=w&&w.querySelector('.bestof__posts');if(p)p.classList.remove('is-clamped');b.parentNode.style.display='none';});});
+/* sub-nav link that opens a tab (Dónde dormir → hotels tab) */
+document.querySelectorAll('a[data-tab]').forEach(function(a){a.addEventListener('click',function(){var t=document.getElementById(a.getAttribute('href').slice(1));var w=t&&t.closest('[data-tabs]');if(!w)return;var b=w.querySelectorAll('.tabs button')[+a.dataset.tab];if(b)b.click();},true);});

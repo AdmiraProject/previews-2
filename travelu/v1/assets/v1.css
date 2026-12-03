@@ -887,3 +887,85 @@ ul{margin:0;padding:0;list-style:none}
 .arch{overflow:hidden}
 @media (max-width:1023px){.arch .wrap{justify-content:flex-start}}
 @media (max-width:767px){.alist__t{font-size:62px;line-height:100px}.ihead h1{font-size:34px}.alist{overflow-x:clip}}
+/* round 5 — destination template (measured vs reference country page: panels 600h, text col 534 @x61, "view more" 120×40 ghost mt/mb 50.235, team img 170×212) */
+.see__s{font-size:14px;line-height:21px;letter-spacing:1.2px;text-transform:uppercase;color:var(--txt);margin:18px 0 0}
+.bestof__posts.is-clamped>.tm:nth-child(n+3){display:none}
+.bestof__more{text-align:center;padding:50.235px 0}
+.bestof__more .btn{min-height:40px;padding:10px 20px}
+.tm__btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.tm__btns .btn{margin-top:0}
+.tm__txt p+p{margin-top:12px}
+.why__l{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px}
+.why__l li{font-size:13px;line-height:19.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--h)}
+.why__l li:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pink);margin:0 8px 2px 0}
+.team__k{display:block;color:var(--blue);font-size:12px}
+.team__c .im img{object-position:50% 20%}
+.c3__l{display:inline-block;margin-top:8px;font-size:12px;line-height:18px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#000}
+.c3__l:hover{color:var(--pink)}
+.best .c3{grid-template-columns:repeat(3,423px);justify-content:center}
+@media (max-width:1400px){.best .c3{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1921px){.bestof{max-width:1920px;margin:0 auto}}
+@media (max-width:767px){
+ .best .c3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:15px;padding:0 15px;margin:0 -15px;scrollbar-width:none}
+ .best .c3::-webkit-scrollbar{display:none}
+ .best .c3__i{flex:0 0 325px;scroll-snap-align:start}.best .c3__i .im{height:350px}
+ .why__l{justify-content:flex-start}
+}
+/* round 5 — trip chapters vs reference (measured live): white day cards 930w, radius 15, shadow 2px 3px 4px rgba(0,0,0,.2), copy col 536 pad 35, media 409×519,
+   orange "Days" label 18/27/700 #cc5426 under the intro, dashed orange timeline with 15px dots, sticky route map at the right */
+.chap{position:relative}
+.chap__in{position:relative;z-index:1}
+.chap__in:before{content:"";position:absolute;left:22px;top:-41px;bottom:-60px;border-left:1px dashed #cc5426;opacity:.7}
+.chap__k{display:none}
+.chap__days{display:block;font-size:18px;line-height:27px;font-weight:700;letter-spacing:.85px;text-transform:uppercase;color:#cc5426;margin:-10px 0 30.6px}
+.chap__p{margin-bottom:28px}
+.chap .day{width:930px;max-width:calc(100% - 0px);background:#fff;border-radius:15px;box-shadow:2px 3px 4px rgba(0,0,0,.2);align-items:stretch;position:relative;margin:0 0 51px}
+.chap .day:before{content:"";position:absolute;left:-57.5px;top:50%;width:15px;height:15px;margin-top:-7.5px;border-radius:50%;background:#cc5426}
+.chap .day__m{flex:0 0 409px;height:519px;margin:0!important;border-radius:0 15px 15px 0}
+.chap .day--l .day__m{border-radius:15px 0 0 15px}
+.chap .day__tx,.chap .day--l .day__tx,.chap .day--txt .day__tx{flex:1 1 auto;margin:0;padding:35px;align-self:flex-start}
+.chap .day--txt{width:930px}
+.chap .day__n{font-size:13px;line-height:19.5px;letter-spacing:.85px;color:#cc5426;margin-bottom:6.375px;display:block}
+.chap .day h4{font-size:18px;line-height:27px;letter-spacing:.85px;margin:0 0 12.75px}
+.chap .day p{color:var(--txt)}
+.chap .day__m.rv{transform:none}
+.route{position:absolute;top:0;right:0;bottom:0;width:calc((100% - 1348px)/2 + 300px);pointer-events:none;z-index:0}
+.route__in{position:sticky;top:130px;padding:40px 0 40px}
+.route svg{display:block;max-width:300px;height:auto}
+.route line{stroke:#c9c3b2;stroke-width:1.2}
+.route line.on{stroke:#cc5426}
+.route circle{fill:#2f2f2f}.route circle.on{fill:#cc5426;opacity:.55}.route circle.cur{fill:#cc5426}
+.route text{font:700 9px/1 var(--b);letter-spacing:.9px;fill:#2f2f2f}.route text.cur{fill:#cc5426}
+@media (max-width:1439px){.route{width:300px}}
+@media (max-width:1300px){.route{display:none}}
+@media (max-width:1180px){.chap .day,.chap .day--txt{width:auto}.chap .day:before{left:-42px}.chap__in:before{left:18px}}
+@media (max-width:767px){
+ .chap__k--m{display:block;font-size:18px;line-height:27px;letter-spacing:.85px;color:#cc5426;margin:0}
+ .chap__days{display:none}
+ .chap__in:before{display:none}.chap .day:before{display:none}
+ .chap .day,.chap .day--r{flex-direction:column;border-radius:0;box-shadow:none;background:#fff}
+ .chap .day__m,.chap .day--l .day__m{flex:none;height:438px;border-radius:0;margin:0!important}
+ .chap .day--r .day__m{order:-1}
+ .chap .day__tx{padding:30px 20px}
+}
+/* where to rest your head (classic itinerary template): 3 × 423×480 cards */
+.rest{background:#fff;text-align:left}.rest .h2{text-align:center;color:#000;margin-bottom:40px}
+.rest__g{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-bottom:40px}
+.rest__c{width:423px}.rest__c .im{height:480px;overflow:hidden;margin-bottom:20px}
+.rest__c .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.rest__c:hover .im img{transform:scale(1.03)}
+.rest__c .t{display:block;font-size:16px;line-height:22.4px;font-weight:700;letter-spacing:.85px;text-transform:uppercase;color:#000;margin-bottom:6px}
+@media (max-width:767px){.rest__g{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 15px;margin:0 -15px 30px}.rest__c{flex:0 0 300px;scroll-snap-align:start}.rest__c .im{height:340px}}
+/* "So, ready to start?" rust band (reference: textured rust, D60 title, black button) */
+.ready2--rust{background:var(--rust) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.ready2--rust:before{display:none}
+/* round 5b — destination parity fixes (390 + 1440) */
+#que-ver{padding-bottom:0}#que-ver .see__s{margin-bottom:0}#que-ver .narrow{padding-bottom:43px}
+@media (max-width:767px){
+ .why{padding:30.6px 0 40.8px}
+ .callbar{position:relative;flex-wrap:nowrap;height:98px;padding:0;margin:30px 15px 0}
+ .callbar .ic{display:flex;flex:0 0 52px}
+ .callbar span{flex:1;padding:0 15px;font-size:12px;line-height:18px}
+ .callbar .btn{position:absolute;inset:0;margin:0;opacity:0;font-size:0}
+ .team__c{width:196px;padding:13px 13px 13px}.team__c .im{width:170px;height:212px}
+ .team{gap:15px}
+}
+@media (max-width:767px){.xp__c{flex:0 0 307px}}
