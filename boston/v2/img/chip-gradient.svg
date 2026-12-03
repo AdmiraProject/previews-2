@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" width="53" height="24" viewBox="0 0 53 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="53" height="24" fill="white"/>
+<rect width="53" height="24" fill="url(#jm-chip-a)" fill-opacity="0.56"/>
+<rect width="53" height="24" fill="url(#jm-chip-b)" fill-opacity="0.2"/>
+<rect width="53" height="24" fill="url(#jm-chip-c)"/>
+<rect width="53" height="24" fill="url(#jm-chip-d)"/>
+<rect width="53" height="24" fill="url(#jm-chip-e)"/>
+<defs>
+<radialGradient id="jm-chip-a" cx="0" cy="0" r="1" gradientTransform="matrix(23.4212 1.92366 -6.48541 13.6999 0 9.11451)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE3CC"/>
+<stop offset="1" stop-color="#FFE3CC" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="jm-chip-b" cx="0" cy="0" r="1" gradientTransform="matrix(43.5436 -3.25191 11.7023 27.1868 -17.1535 6.50382)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#012346"/>
+<stop offset="1" stop-color="#012346" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="jm-chip-c" cx="0" cy="0" r="1" gradientTransform="matrix(-101.932 25.9695 -87.2259 -59.401 74.7718 -1.96946)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE3CC"/>
+<stop offset="1" stop-color="#FFE3CC" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="jm-chip-d" cx="0" cy="0" r="1" gradientTransform="matrix(17.2635 14.7939 -76.6273 15.5143 18.0332 24)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE3CC"/>
+<stop offset="1" stop-color="#FFE3CC" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="jm-chip-e" cx="0" cy="0" r="1" gradientTransform="matrix(22.3216 -10.1679 52.6664 20.0599 5.38797 24)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C5E0FC"/>
+<stop offset="1" stop-color="#C5E0FC" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
