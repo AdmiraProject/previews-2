@@ -1,0 +1,14 @@
+<svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M21.5554 46C16.1479 45.6628 10.8366 43.4279 6.70423 39.2952C2.57191 35.1626 0.337166 29.8508 3.8147e-06 24.4428C5.40753 24.78 10.7188 27.015 14.8512 31.1476C18.9835 35.2803 21.2183 40.592 21.5554 46ZM24.4408 46C24.778 40.592 27.0127 35.2803 31.1451 31.1476C35.2774 27.0149 40.5887 24.78 45.9962 24.4428C45.6591 29.8508 43.4244 35.1626 39.292 39.2952C35.1597 43.4279 29.8484 45.6628 24.4408 46ZM21.5554 0C21.2182 5.40797 18.9835 10.7197 14.8512 14.8524C10.7189 18.985 5.40753 21.22 0 21.5572C0.337158 16.1492 2.57191 10.8374 6.70423 6.70477C10.8366 2.57211 16.1479 0.337189 21.5554 0Z" fill="url(#paint0_angular_154_7831)"/>
+<path d="M45.9963 21.5572L46 21.6184C45.6759 16.1893 43.44 10.853 39.292 6.70477C35.1597 2.57211 29.8484 0.337187 24.4409 0C24.778 5.40797 27.0128 10.7197 31.1451 14.8524C35.2774 18.985 40.5887 21.22 45.9963 21.5572Z" fill="url(#paint1_angular_154_7831)"/>
+<defs>
+<radialGradient id="paint0_angular_154_7831" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(23 23) rotate(90) scale(23 23)">
+<stop offset="1" stop-color="#003AF8"/>
+<stop stop-color="#12AAFF"/>
+</radialGradient>
+<radialGradient id="paint1_angular_154_7831" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(23 23) rotate(90) scale(23 23)">
+<stop offset="1" stop-color="#003AF8"/>
+<stop stop-color="#12AAFF"/>
+</radialGradient>
+</defs>
+</svg>

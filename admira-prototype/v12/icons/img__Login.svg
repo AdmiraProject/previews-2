@@ -1,0 +1,31 @@
+<svg width="1440" height="870" viewBox="0 0 1440 870" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="870" fill="url(#paint0_radial_488_41581)"/>
+<defs>
+<radialGradient id="paint0_radial_488_41581" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1440 870) rotate(-148.51) scale(2828.56 4681.75)">
+<stop stop-color="#D9E2FF"/>
+<stop offset="0.0391298" stop-color="#D1DCFF"/>
+<stop offset="0.059344" stop-color="#CDD9FF"/>
+<stop offset="0.0826764" stop-color="#C9D5FF"/>
+<stop offset="0.1" stop-color="#C5D3FF"/>
+<stop offset="0.119838" stop-color="#C1D0FF"/>
+<stop offset="0.147257" stop-color="#BCCCFF"/>
+<stop offset="0.174677" stop-color="#B6C7FF"/>
+<stop offset="0.210743" stop-color="#AFC2FF"/>
+<stop offset="0.235991" stop-color="#AABEFF"/>
+<stop offset="0.255" stop-color="#A6BBFF"/>
+<stop offset="0.288603" stop-color="#A0B6FF"/>
+<stop offset="0.321459" stop-color="#99B1FF"/>
+<stop offset="0.347747" stop-color="#94ADFF"/>
+<stop offset="0.394269" stop-color="#8BA6FF"/>
+<stop offset="0.409117" stop-color="#88A4FF"/>
+<stop offset="0.429862" stop-color="#83A1FF"/>
+<stop offset="0.44582" stop-color="#809EFF"/>
+<stop offset="0.460837" stop-color="#7D9CFF"/>
+<stop offset="0.477785" stop-color="#7A99FF"/>
+<stop offset="0.495" stop-color="#7697FF"/>
+<stop offset="0.525581" stop-color="#7092FF"/>
+<stop offset="0.551176" stop-color="#6B8EFF"/>
+<stop offset="0.583008" stop-color="#6589FF"/>
+</radialGradient>
+</defs>
+</svg>
