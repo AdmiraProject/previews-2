@@ -11,7 +11,7 @@
   // Dates
   var DAY = 864e5;
   var inicio = new Date(P.inicio), cierre = new Date(P.cierre);
-  var anuncio = new Date(inicio.getTime() + P.diasAnuncio * DAY);
+  var anuncio = new Date(cierre.getTime() + P.diasAnuncio * DAY);
   var fmt = function(d, time){
     var o = { day:'numeric', month:'long', timeZone:'America/Mexico_City' };
     if (time) { o.hour = '2-digit'; o.minute = '2-digit'; }
@@ -30,14 +30,17 @@
   var pad = function(n){ return String(n).padStart(2,'0'); };
   function tick(){
     var now = Date.now(), target = cierre, txt = 'La promo cierra en';
-    if (now < inicio) { target = inicio; txt = 'La promo inicia en'; }
-    else if (now > cierre) { target = anuncio; txt = 'Ganadores en'; }
+    if (now > cierre) { target = anuncio; txt = 'Ganadores en'; }
     if (lbl && lbl.textContent !== txt) lbl.textContent = txt;
     var t = Math.max(0, target - now);
     var v = [Math.floor(t/DAY), Math.floor(t/36e5)%24, Math.floor(t/6e4)%60, Math.floor(t/1e3)%60];
     els.forEach(function(e,i){ e.textContent = i === 0 ? String(v[0]).padStart(2,'0') : pad(v[i]); });
   }
   tick(); setInterval(tick, 1000);
+
+  // Official WhatsApp number, shown everywhere it matters
+  var waTxt = P.whatsappDisplay || 'Número por confirmar';
+  document.querySelectorAll('.js-wa-num').forEach(function(el){ el.textContent = waTxt; });
 
   // Store list + map
   var list = document.getElementById('storeList'), empty = document.getElementById('empty');

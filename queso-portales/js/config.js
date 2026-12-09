@@ -6,6 +6,8 @@ window.PROMO = {
   // VALIDAR: número oficial de WhatsApp (formato internacional sin "+", ej. 5215512345678).
   // Vacío = el botón abre WhatsApp con el mensaje listo para que la persona elija el chat.
   whatsapp: '',
+  // VALIDAR: cómo se muestra el número en la página (ej. '55 1234 5678'). Vacío = "Número por confirmar".
+  whatsappDisplay: '',
 
   // VALIDAR: endpoint para guardar registros (nombre/email). Vacío = solo se guarda en el navegador.
   leadWebhook: '',
@@ -14,8 +16,8 @@ window.PROMO = {
 
   // VALIDAR: fechas oficiales de la dinámica (ISO, hora centro de México).
   inicio: '2026-12-15T00:00:00-06:00',
-  cierre: '2027-01-31T23:59:00-06:00',
-  // Anuncio de ganadores: 60 días (según brief). VALIDAR desde qué fecha cuentan.
+  cierre: '2027-02-28T23:59:00-06:00', // cierre: último día de febrero
+  // Anuncio de ganadores: 60 días después del cierre (según brief). VALIDAR.
   diasAnuncio: 60,
 
   // VALIDAR: URL de bases legales.

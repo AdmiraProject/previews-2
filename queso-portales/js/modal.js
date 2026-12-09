@@ -29,8 +29,20 @@
       $('mHola').textContent = '¡Listo, ' + state.lead.nombre.split(' ')[0] + '!';
       $('mClub').textContent = "Sam's Club · " + state.club.ciudad;
       $('mWa').href = waLink();
-    }
+      startRedirect();
+    } else stopRedirect();
     modal.querySelector('.m-box').scrollTop = 0;
+  }
+
+  var rTimer = null;
+  function stopRedirect(){ if (rTimer) { clearInterval(rTimer); rTimer = null; } }
+  function startRedirect(){
+    stopRedirect(); var n = 4, el = $('mCount');
+    el.textContent = n;
+    rTimer = setInterval(function(){
+      n--; el.textContent = Math.max(n, 0);
+      if (n <= 0) { stopRedirect(); window.location.href = waLink(); }
+    }, 1000);
   }
 
   function renderList(q){
@@ -92,11 +104,13 @@
     go(1);
   }
   function close(){
+    stopRedirect();
     modal.classList.remove('in'); document.body.classList.remove('m-open');
     setTimeout(function(){ modal.hidden = true; }, 220);
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
+  $('mWa').addEventListener('click', function(e){ e.preventDefault(); stopRedirect(); window.location.href = waLink(); });
   document.querySelectorAll('.js-wa').forEach(function(a){
     a.href = '#participar'; a.removeAttribute('target'); a.removeAttribute('rel');
     a.addEventListener('click', open);
@@ -104,7 +118,7 @@
   document.querySelectorAll('.js-bases').forEach(function(a){ a.href = P.bases; });
   modal.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', close); });
   $('mNext').addEventListener('click', next);
-  $('mBack').addEventListener('click', function(){ go(state.step - 1); });
+  $('mBack').addEventListener('click', function(){ stopRedirect(); go(state.step - 1); });
   form.addEventListener('submit', function(e){ e.preventDefault(); next(); });
   form.addEventListener('keydown', function(e){ if (e.key === 'Enter' && e.target.type !== 'checkbox') { e.preventDefault(); next(); } });
   $('mq').addEventListener('input', function(e){ renderList(e.target.value); });
