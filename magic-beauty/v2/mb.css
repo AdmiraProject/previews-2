@@ -1,0 +1,174 @@
+/* Magic Beauty sobre la base 1:1 (db.css). Solo fondos, logo (proporción 3.48 vs 5.0 del original), textos de marca y la ventana de activación. */
+html{scroll-behavior:smooth}
+body{color:#fff}
+a{color:inherit;text-decoration:none}
+[data-act],[data-go],[data-href]{cursor:pointer}
+.menu_mobile{transition:background .3s}
+.menu_mobile.solid{background:rgba(0,0,0,.92)!important}
+.mx-tag{font-family:Montserrat,sans-serif;font-weight:300;font-size:.938vw;letter-spacing:.05em}
+
+/* fondos con material real de Magic */
+@media (min-width:800px){
+  .banner-principal{background-image:url(img/hero.webp?v=13)}
+  .section-welcome-we-want-to-help-you{background-image:url(img/quote.webp?v=13)}
+  .section-welcome-combine-talent{background-image:url(img/band.webp?v=13)}
+  .section-welcome-why-choose-us{background-image:url(img/why.webp?v=13)}
+  .menu_mobile .body-menu-mobile{background-image:linear-gradient(140deg,#0b0420,#000 55%,#1a0630)}
+}
+@media (max-width:800px){
+  .banner-principal{background-image:linear-gradient(180deg,rgba(0,0,0,.72) 0,rgba(0,0,0,0) 22%),url(img/hero-m.webp?v=13)}
+  .section-welcome-we-want-to-help-you{background-image:url(img/quote-m.webp?v=13)}
+  .section-welcome-combine-talent{background-image:url(img/band-m.webp?v=13)}
+  .section-welcome-why-choose-us{background-image:url(img/why-m.webp?v=13)}
+  .menu_mobile .body-menu-mobile{background-image:linear-gradient(160deg,#0b0420,#000 55%,#1a0630)}
+  .mx-tag{display:none}
+}
+.section-welcome-results{background-color:#000}
+.section-welcome-results video{display:block}
+
+/* logo: mismo alto visual que el logotipo original */
+.menu_mobile .logo .logo-img{aspect-ratio:auto}
+@media (min-width:800px){
+  .menu_mobile .logo .logo-img{width:9.05vw}
+  .banner-principal .body-main-banner img{width:27.95vw;display:block;margin:0 auto}
+  .section-welcome-our-center .top-section img{width:17.01vw}
+  .section-welcome-combine-talent .body-combine-talent img{width:19.46vw}
+  .section-welcome-why-choose-us .section-top .choose-icon-section img{width:7.07vw;height:auto;padding-bottom:6.40625vw;box-sizing:content-box}
+  footer .section-2 img{width:13.22vw}
+  .menu_mobile .body-menu-mobile .container-menu .header-menu img:first-of-type{width:12.28vw}
+}
+@media (max-width:800px){
+  .menu_mobile .logo .logo-img{width:37.2vw;margin-left:13.0208333333vw}
+  .banner-principal .body-main-banner img{width:58vw;display:block;margin:0 auto}
+  .section-welcome-our-center .top-section img{width:39.61vw}
+  .section-welcome-combine-talent .body-combine-talent img{width:54.68vw}
+  footer .section-2 img{width:44.46vw}
+  .menu_mobile .body-menu-mobile .container-menu .header-menu img:first-of-type{width:36.69vw}
+}
+
+/* hero: tarjetas "+ info" con producto en lugar de cédula */
+.banner-principal .cards-info .card-more-info .content-card p:nth-of-type(4){opacity:.85}
+.banner-principal .body-main-banner p:first-of-type{letter-spacing:.6em}
+
+/* marcas de cada línea (en el original son logotipos SVG) */
+.card-our-center .wm{font-family:Montserrat,sans-serif;font-weight:200;letter-spacing:.14em;line-height:1;text-align:center}
+.card-our-center .wm b{font-weight:600}
+.card-our-center .wm small{display:block;font-family:Inter,sans-serif;font-weight:300;letter-spacing:.06em;margin-top:.7em;opacity:.85}
+@media (min-width:800px){.card-our-center .wm{font-size:2.15vw}.card-our-center .wm small{font-size:.83vw}}
+@media (max-width:800px){.card-our-center .wm{font-size:7.4vw}.card-our-center .wm small{font-size:3.2vw}}
+
+/* reveal de marca (en el original es un video del logotipo) */
+.mb-reveal{position:relative;background:#000;overflow:hidden;display:flex;align-items:center;justify-content:center}
+@media (min-width:800px){.mb-reveal{aspect-ratio:1920/900}.mb-reveal img{width:34vw}}
+@media (max-width:800px){.mb-reveal{height:76.3358778626vw}.mb-reveal img{width:62vw}}
+.mb-reveal img{opacity:0;filter:blur(10px);transform:scale(1.08);clip-path:inset(0 100% 0 0);transition:opacity 1.6s ease,filter 1.8s ease,transform 2.6s cubic-bezier(.2,.7,.2,1),clip-path 1.9s cubic-bezier(.7,0,.2,1)}
+.mb-reveal i{position:absolute;top:0;bottom:0;width:22vw;left:-30vw;background:linear-gradient(90deg,transparent,rgba(210,50,191,.18),rgba(78,53,244,.22),transparent);filter:blur(20px)}
+.mb-reveal.in img{opacity:1;filter:none;transform:none;clip-path:inset(0 0 0 0)}
+.mb-reveal.in i{animation:sweep 3.2s 0.6s cubic-bezier(.6,0,.3,1) forwards}
+@keyframes sweep{to{left:110vw}}
+
+/* contacto */
+.contact_main_container a{color:#fff}
+.contact_main_container .container-social{cursor:pointer}
+.contact_main_container input::placeholder{color:#fff;opacity:1}
+.captcha_container .info-message{padding-top:.4vw}
+.c-err{color:#ff8fd8;font-family:Inter,sans-serif;font-weight:300;min-height:1.2em}
+@media (min-width:800px){.c-err{font-size:.83vw}}
+@media (max-width:800px){.c-err{font-size:3.6vw}}
+input.bad{border-bottom-color:#ff6fcf!important}
+
+/* animación de entrada (como el original: opacity 0 + translate) */
+[data-rv]{opacity:0;transition:opacity 1.5s cubic-bezier(.42,0,.58,1),transform 1.5s cubic-bezier(.42,0,.58,1)}
+[data-rv=fade]{transition-duration:4s}
+[data-rv=y]{transform:translateY(90px)}
+[data-rv="x-"]{transform:translateX(-50px)}
+[data-rv="x+"]{transform:translateX(100px)}
+[data-rv].in{opacity:1;transform:none}
+.static [data-rv]{opacity:1!important;transform:none!important;transition:none!important}
+.static .mb-reveal img{opacity:1;filter:none;transform:none;clip-path:none;transition:none}
+
+/* ventana de activación */
+.act{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center}
+.act[hidden]{display:none}
+.act-bg{position:absolute;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(6px)}
+.act-box{position:relative;background:#191919;border:1px solid #2b2b2b;width:min(560px,92vw);max-height:92vh;overflow:auto;padding:44px 44px 36px;border-radius:14px}
+.act-box:has([data-s="2"]:not([hidden])){width:min(1000px,96vw)}
+.act-box::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#4e35f4,#d232bf);border-radius:14px 14px 0 0}
+.act-x{position:absolute;right:20px;top:20px;width:18px;cursor:pointer;opacity:.8}
+.act-steps{display:flex;gap:18px;list-style:none;margin-bottom:26px;font-family:Montserrat,sans-serif;font-weight:400;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#777;counter-reset:s}
+.act-steps li{counter-increment:s}
+.act-steps li::before{content:counter(s) ". "}
+.act-steps li.on{color:#fff}
+.act-steps li.on::before{background:linear-gradient(90deg,#4e35f4,#d232bf);-webkit-background-clip:text;color:transparent}
+.act-h{font-family:Montserrat,sans-serif;font-weight:300;font-size:28px;letter-spacing:.02em;margin-bottom:10px}
+.act-h span{font-weight:600}
+.act-p{font-family:Inter,sans-serif;font-weight:300;font-size:16px;line-height:1.45;color:#d6d6d6;margin-bottom:22px}
+.act .input_container{position:relative;margin-bottom:18px}
+.act input,.act select{width:100%;background:transparent;border:none;border-bottom:1px solid #707070;color:#fff;font-family:Inter,sans-serif;font-weight:300;font-size:17px;padding:10px 2px;outline:none;border-radius:0;appearance:none}
+.act select{background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(135deg,#fff 50%,transparent 50%);background-position:calc(100% - 14px) 52%,calc(100% - 9px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+.act select option{background:#191919}
+.act input::placeholder{color:#cfcfcf}
+.act input:focus,.act select:focus{border-bottom-color:#d232bf}
+.act-btn{display:block;width:100%;text-align:center;margin-top:8px;border:none;border-radius:20px;padding:14px 18px;color:#fff;font-family:Montserrat,sans-serif;font-weight:500;font-size:15px;background:linear-gradient(140deg,#4e35f4,#d232bf);cursor:pointer;transition:transform .4s ease}
+.act-btn:hover{transform:scale(1.02)}
+.act-fine{font-family:Inter,sans-serif;font-weight:300;font-size:12px;color:#8d8d8d;margin-top:12px;text-align:center}
+.act-cal{height:min(680px,70vh);background:#fff;border-radius:10px;overflow:hidden}
+.act-cal iframe{width:100%;height:100%;border:0}
+.act-link{display:block;margin:16px auto 0;background:none;border:none;color:#cfcfcf;text-decoration:underline;font-family:Inter,sans-serif;font-size:14px;cursor:pointer}
+@media (max-width:800px){.act-box{padding:36px 22px 26px}.act-h{font-size:23px}.act-cal{height:72vh}}
+
+/* ajustes de paridad medidos contra la referencia (tipografías libres en lugar de Helvetica Now) */
+.logo-a{display:flex}
+@media (min-width:800px){
+  .contact_main_container .captcha_container{min-height:4.3vw}
+  footer .section-1 .container-img img{height:7.36vw;width:auto}
+  .banner-principal .body-main-banner p:first-of-type{padding-top:13px}
+  .banner-principal .bot-main-banner p{line-height:1.45}
+}
+@media (min-width:800px){
+  .section-welcome-about-us .right-section p{min-height:10.07vw}
+  .section-welcome-why-choose-us .card-why-choose-us .desc{min-height:6.94vw}
+  .section-welcome-combine-talent .body-combine-talent{height:21.11vw}
+  .section-welcome-about-us .top-section{min-height:13.54vw}
+  .contact_main_container .preform{line-height:1.185}
+  .section-welcome-brand{padding-bottom:4px}
+  footer .section-3{min-height:13.54vw}
+  footer .section-4 p{line-height:1.42}
+  footer .section-4 .this-site{min-height:5vw}
+  footer .section-5 p{min-height:1.39vw}
+}
+.section-welcome-results::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),rgba(0,0,0,.3) 70%);pointer-events:none}
+.section-welcome-results .body-welcome-results{z-index:2}
+@media (max-width:800px){
+  .contact_main_container{display:none}            /* como el original: en móvil el contacto vive en la ventana de activación */
+  .section-welcome-about-us .right-section p{min-height:53.94vw}
+  .section-welcome-about-us .top-section{min-height:96.44vw}
+  .section-welcome-why-choose-us .card-why-choose-us.type-1{min-height:39.44vw}
+  .section-welcome-why-choose-us .card-why-choose-us.type-2{min-height:32.82vw}
+  .section-welcome-why-choose-us .card-why-choose-us.type-3{min-height:39.44vw}
+  .section-welcome-why-choose-us .card-why-choose-us.type-4{min-height:39.44vw}
+  .section-welcome-combine-talent .body-combine-talent{min-height:80.66vw}
+  .section-welcome-why-choose-us{min-height:282.44vw}
+  footer .section-3{min-height:97.71vw}
+  footer .section-5{min-height:21.37vw}
+}
+/* hero móvil: en el original es otro marcado (tarjetas con botón circular) */
+.cards-info-m{display:none}
+@media (max-width:800px){
+  .menu_mobile .logo .content-right{display:none}
+  .banner-principal .cards-info:not(.cards-info-m),.banner-principal .body-main-banner,.banner-principal .bot-main-banner{display:none}
+  .banner-principal .cards-info-m{display:flex;height:100%;justify-content:space-around;align-items:end}
+  .banner-principal .cards-info .container-info{display:flex;flex-direction:column;align-items:center;width:28vw}
+  .banner-principal .cards-info .container-info .title{font-size:3.8167938931vw;line-height:3.8167938931vw;text-align:center;font-family:Montserrat,sans-serif;font-weight:200}
+  .banner-principal .cards-info .container-info .title span{font-family:Montserrat,sans-serif;font-weight:500}
+  .banner-principal .cards-info .container-info .certification{font-size:3.0534351145vw;line-height:3.8167938931vw;height:16vw;text-align:center;font-family:Inter,sans-serif;font-weight:300}
+  .banner-principal .cards-info .container-info .btn-play{cursor:pointer;position:relative;width:15.2671755725vw;height:15.2671755725vw;margin-top:2.5445292621vw}
+  .banner-principal .cards-info .container-info .btn-play img{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+  .banner-principal .cards-info .container-info .btn-play .border{width:15.2671755725vw;animation:rotar2 10s linear infinite}
+  .banner-principal .cards-info .container-info .btn-play .play{width:10.1730279898vw}
+  .section-welcome-why-choose-us{min-height:267.18vw!important}
+}
+@keyframes rotar2{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+.section-welcome-about-us .center-section video{border-radius:30px;width:100%;display:block;aspect-ratio:2046/988;object-fit:cover;background:#111;margin-bottom:4px}
+@media (max-width:800px){.section-welcome-about-us .center-section video{border-radius:20px}}
