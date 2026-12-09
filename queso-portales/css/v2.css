@@ -391,3 +391,85 @@ body.m-open{overflow:hidden}
 .wa-box b{display:block;font:800 24px/1.15 var(--sans);color:var(--green);letter-spacing:.01em;margin-top:3px}
 .m-redirect{text-align:center;font:500 14px/1.4 var(--sans);color:#5b6b62;margin:6px 0 4px}
 .m-redirect b{color:var(--green)}
+
+/* ===== Portales home system: cream paper, 1240 container, ~140px sections,
+   tan eyebrows, serif titles w/ italic accent, square buttons, white tiles ===== */
+:root{--paper:#fffcf3;--beige:#f4eee2;--ink2:#5f5b50;--tile:#ebe3d2}
+body{background:var(--paper)}
+.hdr{background:rgba(255,252,243,.96)}
+.hero{background:var(--paper)}
+.stores,.ftr{background:var(--paper)}
+.how{background:var(--beige)}
+.wrap,.how .wrap{max-width:1288px;padding:0 24px}
+
+.eyebrow,.eyebrow.light{font:700 11.5px/1 var(--sans);letter-spacing:.22em;text-align:left;margin-bottom:18px}
+.eyebrow{color:var(--tan)}
+.eyebrow.light{color:var(--gold)}
+.h2{font:400 clamp(40px,4vw,62px)/1.04 var(--display);letter-spacing:-.012em}
+.h2 .scr,.dates .scr,.faq .scr,.final .h2 .scr{font-style:italic;color:inherit}
+.how .h2.center{text-align:left}
+.lead{font:400 16px/1.65 var(--sans);color:var(--ink2);margin-top:18px;max-width:470px}
+.lead.light{color:rgba(255,255,255,.78);opacity:1}
+.lead b{color:var(--green)}
+
+.btn{height:46px;padding:0 22px;border-radius:4px;font:600 14px/1 var(--sans);letter-spacing:.01em;text-transform:none}
+.btn:not(.m-next):after{content:"↗";margin-left:8px;font-size:.95em}
+.btn:hover{transform:none;filter:brightness(1.12)}
+.btn-gold{background:#fff;color:var(--green)}
+.btn-ghost{background:none;height:auto;padding:4px 0;border-radius:0;border-bottom:1px solid currentColor;color:var(--green)}
+.btn-sm{height:38px;padding:0 16px;font-size:13px}
+.pill{height:34px;padding:0 14px;border-radius:4px;font:600 12.5px/1 var(--sans);letter-spacing:.01em;text-transform:none}
+
+/* tiles like the home story/recipe cards */
+.store{border-color:var(--tile);border-radius:6px;box-shadow:0 1px 2px rgba(23,52,41,.04)}
+.store h3{font:600 15px/1.25 var(--sans);letter-spacing:0;text-transform:none}
+.store p{font:700 10.5px/1.35 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--tan);margin-top:5px}
+.search input{border-radius:4px;border-color:var(--tile);font-size:15px}
+.search .go{border-radius:4px}
+.s-lbl{font:700 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--tan)}
+.map-wrap{border-radius:8px;border:1px solid var(--tile)}
+
+.card{border-radius:10px}
+.card p{font:400 15px/1.55 var(--sans);opacity:.92}
+.rule{border-top-color:var(--tile);margin:56px auto 40px}
+.disc{font:400 13px/1.5 var(--sans);color:var(--ink2)}
+.tl-n{font-size:20px;width:56px;height:56px}
+.tl-d{font:700 11px/1.3 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.acc summary{font-size:21px}
+.acc p{font:400 15.5px/1.6 var(--sans);color:rgba(255,255,255,.78)}
+.final p{font:400 16px/1.6 var(--sans);color:rgba(255,255,255,.82)}
+.ftr-brand p,.ftr-grid a{font:400 14.5px/1.8 var(--sans)}
+.ftr h4{font:700 11.5px/1 var(--sans);letter-spacing:.2em;color:var(--tan)}
+.ftr-grid{border-bottom-color:var(--tile)}
+
+@media (min-width:1101px){
+  .stores{padding:140px 0;min-height:0}
+  .stores-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:72px;align-items:center}
+  .search{padding:0;margin-top:40px}
+  .store-list{margin-top:24px}
+  .how{padding:140px 0 120px;min-height:0}
+  .how-grid{gap:28px;margin:56px 0 56px}
+  .dates{min-height:0}
+  .dates-in{padding-top:136px;padding-bottom:136px}
+  .faq{min-height:0}
+  .faq-grid{grid-template-columns:minmax(0,1fr) 640px;padding-top:136px;padding-bottom:136px}
+  .final-in{padding-top:140px;padding-bottom:140px}
+  .ftr{padding-top:96px}
+}
+@media (max-width:1100px){
+  .wrap,.how .wrap{padding:0 var(--gut)}
+  .stores,.how{padding:84px 0}
+  .dates-in{padding-top:84px}
+  .faq-grid{padding-top:84px}
+  .final-in{padding-top:84px}
+  .h2{font-size:clamp(36px,9.6vw,48px)}
+}
+@media (min-width:1101px){
+  .hero-copy{left:141px;width:680px}
+  .peek{left:calc(50% + 80px)}
+  .btn.btn-lg,.cta-row .btn:not(.btn-ghost){height:50px;padding:0 26px;font-size:15px}
+  .ftr-grid{padding-bottom:44px}
+}
+.steps p{font:400 14.5px/1.45 var(--sans);color:var(--ink2)}
+.steps p b{color:var(--green);font-weight:600}
+.fine{font:400 12.5px/1.7 var(--sans);color:var(--ink2)}
